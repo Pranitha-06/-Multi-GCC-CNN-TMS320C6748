@@ -1,0 +1,36 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Training runs are generated. A reference trained model is in model/.
+/output/
+/python/output/
+*.log
+
+# The complete synthetic dataset can be regenerated from python/export_dataset.py.
+/data/*.npz
+/data/*.npy
+/data/*.csv
+
+# Code Composer Studio build and workspace artifacts
+/Debug/
+/Release/
+/ccs/Debug/
+/ccs/Release/
+.metadata/
+*.out
+*.obj
+*.o
+*.elf
+*.map
+*.d
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

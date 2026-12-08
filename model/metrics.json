@@ -1,0 +1,29 @@
+{
+  "training_samples": 12000,
+  "validation_samples": 2000,
+  "test_samples": 2000,
+  "epochs": 25,
+  "input_shape": [
+    6,
+    47
+  ],
+  "output_classes": 47,
+  "snr_db": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    20
+  ],
+  "validation": {
+    "accuracy": 0.7695000171661377,
+    "mae_samples": 3.2385001182556152
+  },
+  "test": {
+    "accuracy": 0.7894999980926514,
+    "mae_samples": 2.9560000896453857
+  },
+  "architecture": "Conv1d(6,8,3,padding=1) -> ReLU -> Conv1d(8,1,1); not exact paper CNN",
+  "signal_model": "independently generated synthetic broadband signals, noise, optional single echo"
+}

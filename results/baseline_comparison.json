@@ -1,0 +1,41 @@
+{
+  "dataset": "test synthetic dataset regenerated with train_export.py dataset(2000,seed=300)",
+  "metric": "argmax of each lag curve over -23..23, exact-delay accuracy and MAE",
+  "cnn": {
+    "accuracy": 0.7895,
+    "mae_samples": 2.956
+  },
+  "individual_gcc": [
+    {
+      "method": "Roth",
+      "accuracy": 0.7805,
+      "mae_samples": 3.044
+    },
+    {
+      "method": "SCOT",
+      "accuracy": 0.787,
+      "mae_samples": 2.9465
+    },
+    {
+      "method": "Improved SCOT",
+      "accuracy": 0.7835,
+      "mae_samples": 2.9735
+    },
+    {
+      "method": "PHAT",
+      "accuracy": 0.7835,
+      "mae_samples": 2.9815
+    },
+    {
+      "method": "Parameterized PHAT",
+      "accuracy": 0.792,
+      "mae_samples": 2.9325
+    },
+    {
+      "method": "ML-weighted GCC",
+      "accuracy": 0.7685,
+      "mae_samples": 3.289
+    }
+  ],
+  "interpretation": "CNN does not outperform best individual GCC benchmark on this synthetic test set"
+}
